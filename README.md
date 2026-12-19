@@ -1,5 +1,7 @@
 # Kružić SDK Demo
 
+> **Zastarelo.** Ovaj primer koristi SDK 0.1. Za novu igru pokrenite `npx @kruzic/cli init moja-igra` (kada CLI 0.5 bude na npm-u) ili pogledajte [support.kruzic.rs](https://support.kruzic.rs).
+
 Ovo je demo projekat koji pokazuje kako koristiti [`@kruzic/game-sdk`](https://github.com/kruzic/game-sdk) paket za integraciju igara sa [Kružić](https://kruzic.rs) platformom.
 
 ## Šta je Kružić SDK?
