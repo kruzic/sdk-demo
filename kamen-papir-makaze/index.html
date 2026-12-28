@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Kamen, papir, makaze</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Kamen, papir, makaze</h1>
+      <div id="menu" class="stack">
+        <button id="create" class="primary">Igrajte sa prijateljem</button>
+        <button id="match">Nađite protivnika</button>
+      </div>
+      <div id="table" class="stack" hidden>
+        <p id="status" role="status"></p>
+        <div id="picks" class="row">
+          <button data-pick="kamen">Kamen</button>
+          <button data-pick="papir">Papir</button>
+          <button data-pick="makaze">Makaze</button>
+        </div>
+        <button id="leave">Izađite</button>
+      </div>
+      <p id="message" role="alert"></p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
