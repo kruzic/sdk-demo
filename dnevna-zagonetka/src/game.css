@@ -1,0 +1,44 @@
+h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+#board {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+#board li {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 64px;
+  gap: 6px;
+  align-items: center;
+}
+
+#board span {
+  height: 44px;
+  border-radius: 12px;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+#board b {
+  letter-spacing: 1px;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+#keys button {
+  padding: 0;
+  border-radius: 12px;
+  font-size: 22px;
+}
