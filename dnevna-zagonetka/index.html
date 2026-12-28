@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Dnevna zagonetka</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/game.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Dnevna zagonetka</h1>
+      <p>Pogodite četiri znaka. ● je na pravom mestu, ○ je u šifri, ali na drugom.</p>
+      <ol id="board"></ol>
+      <div id="play" class="stack">
+        <div id="keys"></div>
+        <div class="row">
+          <button id="undo">Obrišite</button>
+          <button id="guess" class="primary">Potvrdite</button>
+        </div>
+      </div>
+      <div id="end" class="stack" hidden aria-live="polite">
+        <h2 id="result"></h2>
+        <p id="streak"></p>
+        <button id="share" class="primary">Podelite rezultat</button>
+        <button id="friends" hidden>Rezultati prijatelja</button>
+        <button id="remind" hidden>Podsetite me sutra</button>
+        <button id="signin" hidden>Prijavite se i sačuvajte niz</button>
+      </div>
+      <p id="message" role="status"></p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

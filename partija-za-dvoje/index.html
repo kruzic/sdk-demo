@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Partija za dvoje</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/game.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Četiri u nizu</h1>
+      <div id="menu" class="stack">
+        <button id="create" class="primary">Igrajte sa prijateljem</button>
+        <button id="match">Nađite protivnika</button>
+        <form id="join" class="row">
+          <input id="code" placeholder="Kod sobe" aria-label="Kod sobe" autocomplete="off" required />
+          <button>Uđite</button>
+        </form>
+      </div>
+      <div id="table" class="stack" hidden>
+        <p id="turn" role="status"></p>
+        <div id="board"></div>
+        <button id="invite">Pozovite prijatelja</button>
+        <button id="again" class="primary" hidden>Revanš</button>
+        <button id="leave">Izađite</button>
+      </div>
+      <p id="message" role="alert"></p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "dnevna-zagonetka",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@kruzic/game-sdk": "^0.20.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,39 @@
+#board {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  padding: 8px;
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+#board button {
+  min-height: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  background: none;
+}
+
+#board button:disabled {
+  opacity: 1;
+}
+
+#board i {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--field);
+}
+
+#board i.p0 {
+  background: #f01414;
+}
+
+#board i.p1 {
+  background: #f9b600;
+}
+
+#join input {
+  flex: 1;
+  min-width: 0;
+}
